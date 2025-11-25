@@ -1,0 +1,39 @@
+/* * Custom CSS for Deepak Kumar S Interactive Resume
+ * Handles font definition, chart container sizing, and accordion transitions.
+ */
+
+/* Sets the global font for the body */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Defines the size and constraints for the Chart.js canvas */
+.chart-container {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 400px;
+    max-height: 450px;
+}
+@media (max-width: 768px) {
+    .chart-container {
+        height: 350px;
+        max-height: 400px;
+    }
+}
+
+/* Accordion Content Styling */
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    /* Smooth transition for the expanding/collapsing effect */
+    transition: max-height 0.3s ease-out;
+}
+
+/* Rotates the arrow icon when the accordion button is open */
+.accordion-button.open .accordion-arrow {
+    transform: rotate(180deg);
+}
